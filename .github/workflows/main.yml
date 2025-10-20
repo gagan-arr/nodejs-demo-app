@@ -26,7 +26,7 @@ jobs:
         run: echo "No tests yet"
 
       - name: Build Docker image
-        run: docker build -t your-dockerhub-username/nodejs-demo-app .
+        run: docker build -t g7ramesh/nodejs-demo-app .
 
       - name: Login to DockerHub
         uses: docker/login-action@v3
@@ -36,5 +36,5 @@ jobs:
 
       - name: Push Docker image
         run: |
-          docker tag your-dockerhub-username/nodejs-demo-app:latest g7ramesh/nodejs-demo-app:latest
+          docker tag g7ramesh/nodejs-demo-app:latest g7ramesh/nodejs-demo-app:latest
           docker push g7ramesh/nodejs-demo-app:latest
