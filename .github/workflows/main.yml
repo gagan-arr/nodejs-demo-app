@@ -36,5 +36,5 @@ jobs:
 
       - name: Push Docker image
         run: |
-          docker tag your-dockerhub-username/nodejs-demo-app:latest your-dockerhub-username/nodejs-demo-app:latest
-          docker push your-dockerhub-username/nodejs-demo-app:latest
+          docker tag your-dockerhub-username/nodejs-demo-app:latest g7ramesh/nodejs-demo-app:latest
+          docker push g7ramesh/nodejs-demo-app:latest
